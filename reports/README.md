@@ -22,6 +22,10 @@ This project analyses employee data using Python, Pandas and Matplotlib.
 4. Open `task1_visualisations.ipynb`.
 5. Run all cells to view the analysis and charts.
 
+## Submission
+
+This folder contains the final findings report and exported Jupyter Notebook for Task 4.
+
 ## Project Files
 - `employees.csv` – Employee dataset
 - `task1_visualisations.ipynb` – Jupyter Notebook
